@@ -1,0 +1,48 @@
+# SOC Alert Enrichment System - Requirements
+# Core dependencies with compatible versions for Python 3.14
+
+# LLM Agents and AI
+langchain>=0.1.0
+openai>=1.0.0
+anthropic>=0.7.0
+
+# Data Processing and Analysis
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+
+# Machine Learning Models
+xgboost>=2.0.0
+lightgbm>=4.0.0
+
+# API and HTTP Clients
+requests>=2.31.0
+aiohttp>=3.8.0
+
+# Configuration and Environment
+python-dotenv>=1.0.0
+
+# Vector Database
+chromadb>=0.4.0
+
+# Configuration Files
+pyyaml>=6.0
+
+# Jupyter Notebooks
+jupyter>=1.0.0
+
+# Testing
+pytest>=7.0.0
+
+# Logging
+loguru>=0.7.0
+
+# Azure Storage
+azure-storage-blob>=12.19.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Additional utilities
+tqdm>=4.65.0
